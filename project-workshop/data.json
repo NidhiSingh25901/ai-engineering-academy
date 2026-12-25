@@ -1,0 +1,12 @@
+{
+ "documents": [
+  {"id":"refund-v2","role":"reader","topic":"refund","text":"Refunds take five business days.","keywords":["refund","refunds","money","return"]},
+  {"id":"shipping-v1","role":"reader","topic":"shipping","text":"Standard shipping takes three business days.","keywords":["shipping","shipment","delivery"]},
+  {"id":"staff-v1","role":"staff","topic":"discount","text":"Staff discount is twenty percent.","keywords":["staff","discount","employee"]},
+  {"id":"reset-v1","role":"reader","topic":"password","text":"Use the account portal to reset your password.","keywords":["password","reset","account"]}
+ ],
+ "tickets": {
+  "42":{"id":"42","role":"reader","summary":"Checkout shows incorrect success heading","criteria":["AC-1: Show exact heading Order placed","AC-2: Invalid input is rejected"],"pr_sha":"demo-123","deployed_sha":"demo-123"},
+  "99":{"id":"99","role":"staff","summary":"Internal staff data correction","criteria":["AC-S1: Only staff can read this work item"],"pr_sha":"demo-999","deployed_sha":"demo-old"}
+ }
+}

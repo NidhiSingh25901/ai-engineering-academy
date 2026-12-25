@@ -1,0 +1,7 @@
+langchain==1.7.1
+langchain-core==1.9.6
+langgraph==1.3.6
+deepagents==0.7.56
+pydantic-ai-slim==2.84.0
+llama-index-core==0.14.26
+haystack-ai==3.6.0

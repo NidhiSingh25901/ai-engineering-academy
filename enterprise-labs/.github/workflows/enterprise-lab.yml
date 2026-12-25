@@ -1,0 +1,20 @@
+# Example for a disposable learning repository; not installed anywhere.
+name: Offline ADLC quality gate
+on:
+  workflow_dispatch:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  offline-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify protected negative controls
+        run: python -m unittest discover -v
+      - name: Produce synthetic release evidence
+        run: python adlc_gate.py
