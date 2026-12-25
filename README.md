@@ -48,3 +48,15 @@ For the optional FastAPI app and framework recipes, follow the setup instruction
 Edit the JavaScript content modules in `dist/`, keeping existing lesson IDs stable so saved progress remains valid. Keep the index's script-loading order intact. Verify navigation, responsive layout, annotation persistence, search, and source links after changes.
 
 Third-party reading and video sources are attributed within lessons. Font licenses are included in `dist/fonts/`.
+
+## Choose a reading style
+
+The default **Simplified English** edition uses short sentences, clear actions, and consistent technical words. It follows selected ASD-STE100 principles, not formal certification. Select **Original wording** on a lesson to view the earlier text. Both editions use the same lesson IDs, local progress and annotation data. Earlier highlights can match their original text more reliably in the original edition.
+
+Run the course structure and readability checks with Node.js (no dependencies):
+
+```sh
+node scripts/check-reading-style.cjs
+```
+
+The sentence length check is a readability heuristic, not an STE100 dictionary or grammar certification.
